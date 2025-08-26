@@ -1,0 +1,16 @@
+@import 'tailwindcss';
+
+:root {
+  --wave-animation: wave 1s ease-in-out both
+}
+
+@keyframes wave {
+  from {
+    r: 15px;
+    opacity: 1;
+  }
+  to {
+    r: 30px;
+    opacity: 0;
+  }
+}
